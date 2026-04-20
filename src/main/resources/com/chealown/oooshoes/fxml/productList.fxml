@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<AnchorPane prefHeight="1097.0" prefWidth="1580.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.chealown.oooshoes.ProductListController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="1580.0" style="-fx-background-color: #7FFF00;">
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="48.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/Icon.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="731.0" layoutY="91.0" text="СПИСОК ТОВАРОВ" />
+            <Label fx:id="nameLB" layoutX="1381.0" layoutY="67.0" text="ФИО" textAlignment="RIGHT" AnchorPane.rightAnchor="168.0" />
+            <Label fx:id="roleLB" layoutX="1381.0" layoutY="98.0" text="Роль" textAlignment="RIGHT" AnchorPane.rightAnchor="168.0" />
+            <Button fx:id="exitBtn" layoutX="1472.0" layoutY="85.0" mnemonicParsing="false" style="-fx-background-color: #00FA9A;" text="выйти" />
+         </children>
+      </AnchorPane>
+      <VBox layoutX="30.0" layoutY="268.0" prefHeight="792.0" prefWidth="1509.0">
+         <children>
+            <HBox fx:id="SSFB" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <TextField prefHeight="26.0" prefWidth="436.0" />
+                  <ComboBox prefWidth="150.0" promptText="сортировка" />
+                  <ComboBox prefWidth="150.0" promptText="фильтрация" />
+               </children>
+            </HBox>
+            <HBox layoutX="10.0" layoutY="10.0" prefHeight="594.0" prefWidth="1509.0">
+               <children>
+                  <ListView fx:id="listView" prefHeight="593.0" prefWidth="1511.0" />
+               </children>
+            </HBox>
+            <HBox layoutX="10.0" layoutY="110.0" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="addBtn" mnemonicParsing="false" style="-fx-background-color: #00FA9A;" text="Добавить" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
