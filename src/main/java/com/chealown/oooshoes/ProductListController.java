@@ -71,7 +71,7 @@ public class ProductListController {
 
     void loadData() throws SQLException, IOException {
         String sql = String.format("SELECT article, pn.product_name, measure, price, \n" +
-                "provider_name, m.manufcaturer_name, category_name, discount, quantity_store, description, photo\n" +
+                "provider_name, m.manufacturer_name, category_name, discount, quantity_store, description, photo\n" +
                 "FROM product\n" +
                 "inner join product_name pn on product.product_name = pn.id\n" +
                 "inner join provider p on provider = p.id\n" +
@@ -84,7 +84,7 @@ public class ProductListController {
             String article = rs.getString("article");
             String name = rs.getString("product_name");
             String category = rs.getString("category_name");
-            String manufacturer = rs.getString("manufcaturer_name");
+            String manufacturer = rs.getString("manufacturer_name");
             String provider = rs.getString("provider_name");
             String measure = rs.getString("measure");
             int discount = rs.getInt("discount");
